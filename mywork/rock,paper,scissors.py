@@ -27,25 +27,36 @@ if numberofplayers==1:
             print("You lose CPU used Paper")
         if cpu==3 and playermove==("Paper"):
             print("You lose CPU used Scissors")
-if numberofplayers==2:
-    player1move=input("Rock,Paper or Scissors? ").capitalize()
-    print("\n" * 50)
-    player2move=input("Rock,Paper or Scissors? ").capitalize()
-    if player1move==("Rock") and player2move==("Paper"):
-            print("Player 2 wins paper>rock")
-    if player1move==("Paper") and player2move==("Scissors"):
+        if playermove!=("Rock") and playermove!=("Paper") and playermove!=("Scissors"):
+            print("not eligible move")
+            retry=("Yes")
+while retry==("YES"):
+    retry=("NO")
+    if numberofplayers==2:
+        player1move=input("Rock,Paper or Scissors? ").capitalize()
+        print("\n" * 50)
+        player2move=input("Rock,Paper or Scissors? ").capitalize()
+        if player1move!=("Rock") and player1move!=("Paper") and player1move!=("Scissors"):
+            print("not eligible move")
+            retry=("YES")
+        if player2move!=("Rock") and player2move!=("Paper") and player2move!=("Scissors"):
+            print("not eligible move")
+            retry=("YES")
+        if player1move==("Rock") and player2move==("Paper"):
+                print("Player 2 wins paper>rock")
+        if player1move==("Paper") and player2move==("Scissors"):
             print("Player 2 wins scissors>paper")
-    if player1move==("Scissors") and player2move==("Rock"):
+        if player1move==("Scissors") and player2move==("Rock"):
             print("Player 2 wins rock>scissors")
-    if player1move==("Rock") and player2move==("Rock"):
+        if player1move==("Rock") and player2move==("Rock"):
             print("You draw both used rock")
-    if player1move==("Paper") and player2move==("Paper"):
+        if player1move==("Paper") and player2move==("Paper"):
             print("You draw both used paper")
-    if player1move==("Scissors") and player2move==("Scissors"):
+        if player1move==("Scissors") and player2move==("Scissors"):
             print("You draw both used scissors")
-    if player2move==("Rock") and player1move==("Paper"):
+        if player2move==("Rock") and player1move==("Paper"):
             print("Player 1 wins paper>rock")
-    if player2move==("Paper") and player1move==("Scissors"):
+        if player2move==("Paper") and player1move==("Scissors"):
             print("Player 1 wins scissors>paper")
-    if player2move==("Scissors") and player1move==("Rock"):
+        if player2move==("Scissors") and player1move==("Rock"):
             print("Player 1 wins rock>scissors")
